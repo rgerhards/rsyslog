@@ -1,0 +1,19 @@
+.agent/skills/rsyslog-release/SKILL.md
+  s_fab5cd2bfa46f3::t_40ed0bb80e3dde 53-56,120-121,328-329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0cc2b8c8219aef30338dcb756e1c9ae5c2efd638",
+  "prompts": {},
+  "sessions": {
+    "s_fab5cd2bfa46f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2563f-a56d-7811-803b-aa68d28d6fae",
+        "model": "unknown"
+      },
+      "human_author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
