@@ -1,0 +1,14 @@
+tests/omdtls-server-identity.py
+  h_95716f3de0caf5 97-98,168,186,191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ef9e6a6b9fa23e7d2f0d1746dddcb7f56bf0de13",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
