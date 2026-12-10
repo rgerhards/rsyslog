@@ -14,47 +14,63 @@
 
 ---
 name: weekly_run_macos
+run-name: macOS Intel Homebrew validation
 
 'on':
-  schedule:
-    # Every Monday at 03:00 UTC
-    - cron: '0 3 * * 1'
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   check_run:
-    permissions:
-      contents: read
-    strategy:
-      # Do not cancel other matrix jobs if one fails
-      # We want a full picture weekly
-      fail-fast: false
-      matrix:
-        # Pair each supported macOS image with its native runner architecture.
-        platform:
-          - {os: macos-15, arch: x64, runner: macos-15-intel}
-          - {os: macos-15, arch: arm64, runner: macos-15}
-          - {os: macos-26, arch: x64, runner: macos-26-intel}
-          - {os: macos-26, arch: arm64, runner: macos-26}
-        sanitizer: [none, asan, tsan]
-    runs-on: ${{ matrix.platform.runner }}
+    if: >-
+      github.repository == 'rgerhards/rsyslog' &&
+      github.ref == 'refs/heads/codex/macos-intel-brew-probe-7669'
+    runs-on: macos-15-intel
     timeout-minutes: 15
-    name: Weekly CI ${{ matrix.platform.os }} ${{ matrix.platform.arch }} ${{ matrix.sanitizer }}
     env:
       USE_AUTO_DEBUG: true
       ABORT_ALL_ON_TEST_FAIL: true
     steps:
-      - name: add extra dependencies
+      - name: Confirm native Intel runner and matching image
+        shell: bash
         run: |
-          brew install pkgconf \
-            gnutls \
-            libestr \
-            libfastjson \
-            docutils \
-            autoconf \
-            autoconf-archive \
-            automake \
-            libtool
+          sw_vers
+          machine=$(uname -m)
+          image_version=${ImageVersion:-}
+          printf 'Architecture=%s ImageOS=%s ImageVersion=%s\n' "$machine" "${ImageOS:-}" "$image_version"
+          if [[ "$machine" != x86_64 || ! "$image_version" =~ ^([0-9]{8})[.]([0-9]{4})[.]([0-9]+)$ ]]; then
+            echo '::error::Need native Intel and a verifiable GitHub runner image version'
+            exit 1
+          fi
+          image_date=${BASH_REMATCH[1]}
+          build_number=${BASH_REMATCH[2]}
+          revision=${BASH_REMATCH[3]}
+          if (( 10#$image_date < 20261207 ||
+                (10#$image_date == 20261207 &&
+                 (10#$build_number < 896 || (10#$build_number == 896 && 10#$revision < 2))) )); then
+            echo '::error::Runner image predates 20261207.0896.2; this job cannot verify the setup fix'
+            exit 1
+          fi
+
+      - name: Compare plans and install dependencies with upgrade suppression
+        shell: bash
+        run: |
+          brew --version
+          formulas=(pkgconf gnutls libestr libfastjson docutils autoconf autoconf-archive automake libtool)
+          installed=$(brew list --formula --versions)
+          for formula in "${formulas[@]}"; do
+            if ! grep -E "^(${formula}|.*/${formula}) " <<< "$installed"; then
+              printf 'Missing formula: %s\n' "$formula"
+            fi
+          done
+          echo 'Baseline plan'
+          env -u HOMEBREW_NO_INSTALL_UPGRADE brew install --dry-run "${formulas[@]}"
+          echo 'Plan with HOMEBREW_NO_INSTALL_UPGRADE=1'
+          HOMEBREW_NO_INSTALL_UPGRADE=1 brew install --dry-run "${formulas[@]}"
+          echo 'Install with HOMEBREW_NO_INSTALL_UPGRADE=1'
+          HOMEBREW_NO_INSTALL_UPGRADE=1 /usr/bin/time -p brew install "${formulas[@]}"
 
       - name: git checkout project
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -66,11 +82,11 @@ jobs:
           BASE_CFLAGS="-g -O1 -fno-omit-frame-pointer"
           BASE_LDFLAGS="-g"
 
-          if [ "${{ matrix.sanitizer }}" = "asan" ]; then
+          if [ "none" = "asan" ]; then
             export CFLAGS="$BASE_CFLAGS -fsanitize=address \
               -fsanitize-address-use-after-scope"
             export LDFLAGS="$BASE_LDFLAGS -fsanitize=address"
-          elif [ "${{ matrix.sanitizer }}" = "tsan" ]; then
+          elif [ "none" = "tsan" ]; then
             export CFLAGS="$BASE_CFLAGS -fsanitize=thread"
             export LDFLAGS="$BASE_LDFLAGS -fsanitize=thread"
           else
@@ -104,21 +120,21 @@ jobs:
         id: run_tests
         continue-on-error: true
         env:
-          MATRIX_OS: ${{ matrix.platform.os }}
-          MATRIX_ARCH: ${{ matrix.platform.arch }}
-          MATRIX_SANITIZER: ${{ matrix.sanitizer }}
+          MATRIX_OS: macos-15
+          MATRIX_ARCH: x64
+          MATRIX_SANITIZER: none
           RSYSLOG_FLAKE_PHASE_NAME: >-
-            weekly-macos-${{ matrix.platform.os }}-${{ matrix.platform.arch }}-${{ matrix.sanitizer }}
+            weekly-macos-macos-15-x64-none
         run: |
           ulimit -c unlimited
           sudo mkdir -p /cores
           sudo sysctl -w kern.corefile=/cores/core-%P
-          if [ "${{ matrix.sanitizer }}" = "asan" ]; then
+          if [ "none" = "asan" ]; then
             export ASAN_OPTIONS=":halt_on_error=1:\
               check_initialization_order=1:strict_init_order=1:\
               detect_stack_use_after_return=1:print_stacktrace=1:\
               suppressions=$PWD/tests/asan-macos.supp"
-          elif [ "${{ matrix.sanitizer }}" = "tsan" ]; then
+          elif [ "none" = "tsan" ]; then
             export TSAN_OPTIONS=":halt_on_error=1:\
               detect_deadlocks=1:history_size=7:suppressions=$PWD/tests/tsan-rt.supp"
           fi
@@ -139,7 +155,7 @@ jobs:
       - name: Upload result artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: res-${{ matrix.platform.os }}-${{ matrix.platform.arch }}-${{ matrix.sanitizer }}
+          name: res-macos-15-x64-none
           path: result.txt
 
       - name: Upload test failure evidence
@@ -147,7 +163,7 @@ jobs:
         uses: $/.github/actions/upload-flake-evidence
         with:
           job-name: >-
-            weekly-macos-${{ matrix.platform.os }}-${{ matrix.platform.arch }}-${{ matrix.sanitizer }}
+            weekly-macos-macos-15-x64-none
 
       - name: Show failed test logs
         if: steps.run_tests.outputs.status == 'failure'
@@ -161,85 +177,3 @@ jobs:
       - name: Fail job if tests failed
         if: steps.run_tests.outputs.status == 'failure'
         run: exit 1
-
-  report:
-    name: Summarize and report failures
-    needs: check_run
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      issues: write
-    if: always()
-    steps:
-      - name: Download all result artifacts
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          path: results
-
-      - name: Build summary
-        id: summary
-        run: |
-          set -e
-          {
-            echo "Weekly macOS matrix results"
-            echo ""
-            echo "Use the linked run and ci-failure artifacts to decide"
-            echo "whether each failure was a one-off flake or a regression"
-            echo "that needs a fix. The long-term expectation is that"
-            echo "flakes become rarer as the recurring causes are fixed."
-            echo ""
-            echo "| OS | Arch | Sanitizer | Status |"
-            echo "| --- | --- | --- | --- |"
-          } > summary.md
-          FAILURES=0
-          while IFS= read -r -d '' f; do
-            line=$(cat "$f")
-            IFS=',' read -r os arch sanitizer status <<< "$line"
-            echo "| $os | $arch | $sanitizer | $status |" >> summary.md
-            if [ "$status" != "success" ]; then
-              FAILURES=$((FAILURES+1))
-            fi
-          done < <(find results -type f -name 'result.txt' -print0)
-          echo "failures=$FAILURES" >> "$GITHUB_OUTPUT"
-
-      - name: Create or update tracking issue
-        if: >-
-          steps.summary.outputs.failures != '0' &&
-          github.repository == 'rsyslog/rsyslog'
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
-        with:
-          script: |
-            const fs = require('fs');
-            const body = fs.readFileSync('summary.md', 'utf8');
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            const query = `repo:${owner}/${repo} ` +
-                          `is:issue is:open in:title Weekly macOS matrix failures`;
-            const { data: issues } =
-              await github.rest.search.issuesAndPullRequests({
-                q: query,
-                per_page: 1,
-              });
-            if (issues.items && issues.items.length > 0) {
-              const issue = issues.items[0];
-              await github.rest.issues.update({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: issue.number,
-                body,
-              });
-            } else {
-              await github.rest.issues.create({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                title: 'Weekly macOS matrix failures',
-                body,
-                labels: ['CI']
-              });
-            }
-
-      - name: Upload summary as artifact
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: weekly-macos-summary
-          path: summary.md
