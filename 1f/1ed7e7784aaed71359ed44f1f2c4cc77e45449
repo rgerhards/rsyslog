@@ -1,0 +1,24 @@
+tests/have_relpEngineSetTLSLibByName.c
+  h_95716f3de0caf5 2-3,7-16,19-35
+tests/sndrcv_relp_tls_prio.sh
+  h_95716f3de0caf5 10-58,63-69,71,76,79,81-89,91,93
+tests/testsuites/sndrcv-relp-tls-prio-sender.yaml
+  h_95716f3de0caf5 1-12
+tests/Makefile.am
+  h_95716f3de0caf5 3263-3265,4981-4983,5381-5384
+tests/yaml-sndrcv-relp-tls-prio.sh
+  h_95716f3de0caf5 1-4
+tests/testsuites/sndrcv-relp-tls-prio-receiver.yaml
+  h_95716f3de0caf5 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1f1ed7e7784aaed71359ed44f1f2c4cc77e45449",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
