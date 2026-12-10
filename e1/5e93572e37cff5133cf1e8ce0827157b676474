@@ -1,0 +1,19 @@
+.github/workflows/run_macos_weekly.yml
+  s_25f9221f0780f5::t_d79a7f37abfe9f 33-38,40,42,108,132-133,142,150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e15e93572e37cff5133cf1e8ce0827157b676474",
+  "prompts": {},
+  "sessions": {
+    "s_25f9221f0780f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26051-06f4-7923-8571-3e45870cbc48",
+        "model": "unknown"
+      },
+      "human_author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
