@@ -1,0 +1,14 @@
+.github/workflows/run_macos_weekly.yml
+  h_95716f3de0caf5 107-109,135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "caee8dc0bce4af537e0895020794f3857f5376d5",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
