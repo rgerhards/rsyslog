@@ -1,0 +1,20 @@
+benchmarks/rainerscript-variables/.gitignore
+  h_95716f3de0caf5 1-2
+benchmarks/rainerscript-variables/run.py
+  h_95716f3de0caf5 1-444
+benchmarks/rainerscript-variables/test_workloads.py
+  h_95716f3de0caf5 1-68
+benchmarks/rainerscript-variables/workloads.py
+  h_95716f3de0caf5 1-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "492c24bb6dd32104ba265d888499b2caa5f4db74",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
