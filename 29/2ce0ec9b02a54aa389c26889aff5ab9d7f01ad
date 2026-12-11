@@ -1,0 +1,22 @@
+grammar/rainerscript.c
+  h_95716f3de0caf5 3210,3827,4920,4922-4928,5356-5359,6592,6598-6601
+grammar/rainerscript.h
+  h_95716f3de0caf5 212,290,292,424
+runtime/msg.c
+  h_95716f3de0caf5 288-291,3353-3356,3403,3429-3433,4831,4833-4834,4847-4848,4851-4862,4867-4878,4939-5029,5049-5052,5074-5079,5088-5092,5094,5103,5112-5116
+runtime/msg.h
+  h_95716f3de0caf5 324-325,327,334
+tests/json-array-index-forms.sh
+  h_95716f3de0caf5 3-9,15,17-26,28,31,34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "292ce0ec9b02a54aa389c26889aff5ab9d7f01ad",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
