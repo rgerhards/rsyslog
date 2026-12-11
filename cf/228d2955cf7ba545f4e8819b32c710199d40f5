@@ -1,0 +1,32 @@
+benchmarks/rainerscript-variables/diagnostics-memory.py
+  h_95716f3de0caf5 1-248
+benchmarks/rainerscript-variables/diagnostics-module-abi.py
+  h_95716f3de0caf5 1-148
+benchmarks/rainerscript-variables/diagnostics-profile.py
+  h_95716f3de0caf5 1-165
+benchmarks/rainerscript-variables/diagnostics-wide.py
+  h_95716f3de0caf5 1-130
+benchmarks/rainerscript-variables/diagnostics.md
+  h_95716f3de0caf5 1-114
+benchmarks/rainerscript-variables/module-abi-probe.c
+  h_95716f3de0caf5 1-103
+benchmarks/rainerscript-variables/replay.py
+  h_95716f3de0caf5 1-140
+benchmarks/rainerscript-variables/report.py
+  h_95716f3de0caf5 1-69
+benchmarks/rainerscript-variables/test_workloads.py
+  h_95716f3de0caf5 40-47
+benchmarks/rainerscript-variables/workloads.py
+  h_95716f3de0caf5 119-121,123-124,210-212,286-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cf228d2955cf7ba545f4e8819b32c710199d40f5",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
