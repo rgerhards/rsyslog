@@ -1,0 +1,36 @@
+grammar/rainerscript.c
+  h_95716f3de0caf5 3184-3187,3196-3201,4845-4846,4853,4870,4929-4934,6488-6489,6510,6541-6542,6558,6587,6597-6601
+grammar/rainerscript.h
+  h_95716f3de0caf5 283,290,423
+runtime/action.c
+  h_95716f3de0caf5 1385-1386
+runtime/errmsg.c
+  h_95716f3de0caf5 328-346,348-352
+runtime/msg.c
+  h_95716f3de0caf5 34,39-42,133-298,827-828,1001-1002,1193-1195,1197-1199,1239-1240,1246-1249,1314-1315,2447-2451,3420-3435,3500,3561-3578,3585-3586,3588,3644,4541,4543,5150,5186-5193,5246-5251,5318-5332,5528-5530,5535-5540
+runtime/msg.h
+  h_95716f3de0caf5 163-165,293-295,340
+runtime/parser.c
+  h_95716f3de0caf5 736
+runtime/ruleset.c
+  h_95716f3de0caf5 203-217,223-226
+runtime/segdisk_codec.c
+  h_95716f3de0caf5 165,168-171,229-230
+runtime/template.c
+  h_95716f3de0caf5 878,1990
+runtime/template.h
+  h_95716f3de0caf5 71
+tests/rscript-json-var-eval-semantics.sh
+  h_95716f3de0caf5 9-11,27-31,34-51,96-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "92a6e631bee952e4ef87851de4c4bbfc77d067dd",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
