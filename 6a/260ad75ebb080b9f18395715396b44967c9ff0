@@ -1,0 +1,26 @@
+plugins/mmnormalize/mmnormalize.c
+  h_95716f3de0caf5 769-774,816-818,823
+runtime/errmsg.c
+  h_95716f3de0caf5 328-346,348-352
+runtime/msg.c
+  h_95716f3de0caf5 130-271,800,973-974,1165-1166,1168-1170,1210-1211,1217-1220,1285-1286,2418-2422,3391-3406,3471,3532-3549,3556-3557,3559,3615,4512,4514,5121,5157-5164,5217-5222,5289-5303,5474-5476,5502-5504
+runtime/msg.h
+  h_95716f3de0caf5 163-164,292-293
+runtime/ruleset.c
+  h_95716f3de0caf5 203-206,213-216
+runtime/segdisk_codec.c
+  h_95716f3de0caf5 165,168-171,229-230
+tests/rscript-json-var-eval-semantics.sh
+  h_95716f3de0caf5 9-11,27-31,34-51,96-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a260ad75ebb080b9f18395715396b44967c9ff0",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
