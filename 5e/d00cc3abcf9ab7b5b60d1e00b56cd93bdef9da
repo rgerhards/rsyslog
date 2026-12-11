@@ -1,0 +1,30 @@
+tests/imrelp-manyconn.sh
+  s_2013b11e2da669::t_228faa4b122643 5,15
+  s_2013b11e2da669::t_0161f967baff6f 4,6-8,13-14,16,27
+tests/imrelp-tls-mixed-chainedcert2.sh
+  s_2013b11e2da669::t_59d9572a7d9f0d 7-8
+  s_2013b11e2da669::t_0161f967baff6f 6,9-10,39,50
+tests/imrelp-tls-mixed-chainedcert.sh
+  s_2013b11e2da669::t_59d9572a7d9f0d 7-8
+  s_2013b11e2da669::t_0161f967baff6f 6,10-11,40,51
+tests/sndrcv_relp_tls_chainedcert.sh
+  s_2013b11e2da669::t_0161f967baff6f 8-9,28,50
+tests/imrelp-tls-chainedcert.sh
+  s_2013b11e2da669::t_0161f967baff6f 10-11,33,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5ed00cc3abcf9ab7b5b60d1e00b56cd93bdef9da",
+  "prompts": {},
+  "sessions": {
+    "s_2013b11e2da669": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26430-aad8-7843-9195-2645a03dd4fb",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
