@@ -1,0 +1,26 @@
+contrib/omhttp/omhttp.c
+  h_95716f3de0caf5 255,877-878,1028-1030,1045-1052,1660-1665,1668,1884,1891,1900,1984-1987,1993,2019,2040
+doc/source/reference/parameters/omhttp-retry-addmetadata.rst
+  h_95716f3de0caf5 3-6,34-38
+tests/omhttp-batch-dynrestpath.sh
+  h_95716f3de0caf5 5-7,14-16,22,26-28,36-37,48,54-56,58
+tests/omhttp-batch-kafkarest-retry.sh
+  h_95716f3de0caf5 5-7,13,21,70-71,73-76,79
+tests/omhttp-batch-retry-metadata.sh
+  h_95716f3de0caf5 7-8,15-16,95
+tests/omhttp-validate-response.py
+  h_95716f3de0caf5 1-2,97-99
+tests/omhttp_server.py
+  h_95716f3de0caf5 1-2,9,107,190-191,193-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ec7b3163240459a4dd2b68b01381a2338571fa26",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
