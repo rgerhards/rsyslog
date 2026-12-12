@@ -1,0 +1,20 @@
+doc/ai/module_map.yaml
+  h_95716f3de0caf5 265-266
+doc/source/configuration/modules/omelasticsearch.rst
+  h_95716f3de0caf5 28-41
+plugins/omelasticsearch/omelasticsearch.c
+  h_95716f3de0caf5 225-226,335,475-482,484-501,503-504,506-509,972,1414-1416,1459,1464-1466,1469,1477-1478,1510,1536,1588-1593,1709-1716,1718,1720-1732,1771,1823,1831,1843-1844,1862-1863,2173,2220-2224,2226-2227,2232
+tests/omelasticsearch-bulk-readonly-retry.sh
+  h_95716f3de0caf5 3-8,28,54-71,82,84-85,99,104-129,132-135,137-152,154-157,161-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "35c13235b88c744fb0d11df6a3404248c457790a",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
