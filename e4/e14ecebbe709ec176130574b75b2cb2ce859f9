@@ -1,0 +1,17 @@
+plugins/omotel/omotel.c
+  h_95716f3de0caf5 1214-1258,1274,2053,2076-2077,2095-2096,2139
+tests/omotel-http-batch.sh
+  h_95716f3de0caf5 8-9,42-43,108
+  h_95716f3de0caf5 18,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e4e14ecebbe709ec176130574b75b2cb2ce859f9",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
