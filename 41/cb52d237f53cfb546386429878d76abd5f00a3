@@ -1,0 +1,20 @@
+contrib/imdocker/imdocker.c
+  h_95716f3de0caf5 149-150,152,767,1602-1615,1620-1622,1641-1647,1652-1655,1681-1686,1695,1697,1699-1712,1715,1720-1725,1784-1794,1797-1805,1841,1897-1908,1913,1930,1933-1934,1953-1959
+tests/Makefile.am
+  h_95716f3de0caf5 1811
+tests/imdocker-discovery.sh
+  h_95716f3de0caf5 1-35
+tests/imdocker-facility-server.py
+  h_95716f3de0caf5 3-7,22-26,28-38,41-50,62,70,72-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "41cb52d237f53cfb546386429878d76abd5f00a3",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
