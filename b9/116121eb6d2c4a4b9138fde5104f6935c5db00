@@ -1,0 +1,18 @@
+contrib/mmkubernetes/mmkubernetes.c
+  h_95716f3de0caf5 58,525,530-531,1986-2015,2101-2102,2167-2168,2207,2214
+tests/mmkubernetes-namespace-metadata-off.sh
+  h_95716f3de0caf5 6-8,41,50-57,59,70-77,84
+tests/mmkubernetes_test_server.py
+  h_95716f3de0caf5 1,187-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b9116121eb6d2c4a4b9138fde5104f6935c5db00",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
