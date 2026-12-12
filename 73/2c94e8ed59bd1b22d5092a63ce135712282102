@@ -1,0 +1,21 @@
+tests/omhttpfs-server.py
+  h_95716f3de0caf5 1-48
+contrib/omhttpfs/omhttpfs.c
+  h_95716f3de0caf5 90,347,375-379,381-390,392-393,536-539,542
+tests/omhttpfs-exceptions.sh
+  h_95716f3de0caf5 1-40
+tests/Makefile.am
+  h_95716f3de0caf5 3649-3652
+  h_95716f3de0caf5 1796-1798
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "732c94e8ed59bd1b22d5092a63ce135712282102",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
