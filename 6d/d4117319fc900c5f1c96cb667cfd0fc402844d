@@ -1,0 +1,18 @@
+plugins/mmjsonparse/mmjsonparse.c
+  h_95716f3de0caf5 240-244,292-296,434
+tests/Makefile.am
+  h_95716f3de0caf5 2322
+tests/mmjsonparse-find-json-budget.sh
+  h_95716f3de0caf5 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6dd4117319fc900c5f1c96cb667cfd0fc402844d",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
