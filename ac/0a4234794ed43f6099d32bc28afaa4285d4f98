@@ -1,0 +1,22 @@
+plugins/imptcp/imptcp.c
+  h_95716f3de0caf5 70,529,536
+plugins/imuxsock/imuxsock.c
+  h_95716f3de0caf5 55,574
+runtime/Makefile.am
+  h_95716f3de0caf5 131
+runtime/socket_mode.h
+  h_95716f3de0caf5 1-45
+tests/imuxsock_logger.sh
+  h_95716f3de0caf5 3,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ac0a4234794ed43f6099d32bc28afaa4285d4f98",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
