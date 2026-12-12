@@ -1,0 +1,16 @@
+plugins/omdtls/omdtls.c
+  h_95716f3de0caf5 429-434
+tests/sndrcv_dtls_certvalid.sh
+  h_95716f3de0caf5 5-7,61,63-69,71,96-98,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1dd1b81593207a5273a9deb384f6d86d6ccb495a",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
