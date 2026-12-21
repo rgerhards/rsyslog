@@ -1,0 +1,46 @@
+compat/ifaddrs.h
+  s_5362aeb25440db::t_e63ddfc9e281a6 1-4,6,14,21-27,32,42-43,48-49
+  s_5362aeb25440db::t_e6d6ab61c9a9c3 8-9,11,13,15-20,35-40,45,47
+compat/getifaddrs.c
+  s_5362aeb25440db::t_484808761deba8 1,4,24,26-32,34,36,47-53,61-69,80,83,85-86,89-101,107-108,110-122,125-141,143-145,147-160,162-166,168-194,228,230,237-238,240-260,263-280,282-284,286-292,298,304,310-311,313,320-321,324-328,330-344,346,348
+  s_5362aeb25440db::t_e6d6ab61c9a9c3 6,8-10,12,14-16,18-19,21,37-45,73-79,102-106,124,232-235,239,315-319,322
+  s_5362aeb25440db::t_650d7e0a27c5d2 56-59,195-198,201-204,209-213,215-219,222-225,293-297,299-303,305-309
+  s_5362aeb25440db::t_4809cf22b4563a 207-208,220-221
+  s_5362aeb25440db::t_ae68d3427b3a61 81-82,84,88
+plugins/imsolaris/solaris_backend.h
+  s_5362aeb25440db::t_2aedda6319a85c 1-7,12-14
+  s_5362aeb25440db::t_b813f4cd6b5ed0 9
+plugins/imsolaris/solaris_backend.c
+  s_5362aeb25440db::t_88bd7a2d7ad7b1 9,33-34,36-44,46-48,50-57,143
+  s_5362aeb25440db::t_e6d6ab61c9a9c3 61-64
+  s_5362aeb25440db::t_ae68d3427b3a61 16,174,176-178
+  s_5362aeb25440db::t_a8fab7d4bfe259 115,120-124,126-127,133
+  s_5362aeb25440db::t_b813f4cd6b5ed0 69,75,111,117,130,136,140,145-151,157,159,167
+  s_5362aeb25440db::t_2aedda6319a85c 1-2,4-5,7-8,15,17,22,24-26,28,30-32,60,65,70-71,73-74,78-82,84-86,88-89,91-102,105-108,112,114,116,118-119,128-129,132,134-135,137-139,144,152-156,158,162-166,171-173,175,180-183,185,187
+  s_5362aeb25440db::t_ecf50940441611 19
+plugins/imsolaris/Makefile.am
+  s_5362aeb25440db::t_fd64fc158c9d42 3
+plugins/imsolaris/imsolaris.c
+  s_5362aeb25440db::t_b813f4cd6b5ed0 353
+  s_5362aeb25440db::t_fd64fc158c9d42 84
+  s_5362aeb25440db::t_1774c8b908a0c0 112
+  s_5362aeb25440db::t_88bd7a2d7ad7b1 381-384
+doc/ai/relicensing/ledger/plugins__imsolaris__imsolaris.c.yaml
+  s_5362aeb25440db::t_1774c8b908a0c0 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "851ba216880bba3e0aa7752ba771557d95a2f0b1",
+  "prompts": {},
+  "sessions": {
+    "s_5362aeb25440db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29927-8c22-7032-ba0d-ed35b9936518",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
