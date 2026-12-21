@@ -1,0 +1,25 @@
+doc/ai/relicensing/ledger/compat__getifaddrs.c.yaml
+  s_5362aeb25440db::t_d8642b2f2c0a2b 1-28
+doc/ai/relicensing/ledger/compat__ifaddrs.h.yaml
+  s_5362aeb25440db::t_d8642b2f2c0a2b 1-25
+doc/ai/relicensing/ledger/plugins__imsolaris__solaris_backend.h.yaml
+  s_5362aeb25440db::t_d8642b2f2c0a2b 1-23
+doc/ai/relicensing/ledger/plugins__imsolaris__solaris_backend.c.yaml
+  s_5362aeb25440db::t_d8642b2f2c0a2b 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b10b81221b90b2ee31f1c7f1f8bdb985d111ff77",
+  "prompts": {},
+  "sessions": {
+    "s_5362aeb25440db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29927-8c22-7032-ba0d-ed35b9936518",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
