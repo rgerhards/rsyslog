@@ -1,0 +1,16 @@
+.github/el10-daily-stable-policy.yml
+  h_95716f3de0caf5 10-19
+.github/el9-daily-stable-policy.yml
+  h_95716f3de0caf5 10-19,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89bb3fc73bc1b6946560314fb0d80a378b424cf2",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
