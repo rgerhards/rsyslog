@@ -1,0 +1,26 @@
+plugins/AGENTS.md
+  h_95716f3de0caf5 102-105
+runtime/AGENTS.md
+  h_95716f3de0caf5 58-61
+tests/Makefile.am
+  h_95716f3de0caf5 1330,3220-3221,3897-3904,4371-4373
+tests/imtcp-epoll-listener-failure.sh
+  h_95716f3de0caf5 1-111
+tests/override_epoll_listener.c
+  h_95716f3de0caf5 1-51
+tests/testsuites/yaml-imtcp-epoll-listener-failure.yaml
+  h_95716f3de0caf5 1-28
+tests/yaml-imtcp-epoll-listener-failure.sh
+  h_95716f3de0caf5 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6753dd8c9f664fd2c86db4c59df9c89db9a0fb9e",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
