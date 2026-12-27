@@ -1,0 +1,16 @@
+contrib/imhttp/imhttp.c
+  h_95716f3de0caf5 30,51,242-243,245,433-471,475,1612-1616,1644-1645,2030-2032,2054-2058
+doc/ai/module_map.yaml
+  h_95716f3de0caf5 332-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9e593eed9f5ba2b7ae7e82df33b7083a3c50c58",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
