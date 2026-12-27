@@ -1,0 +1,16 @@
+tests/imfile-logrotate-async.sh
+  h_95716f3de0caf5 8-10,92,112-116,118,131-138,162,167
+tests/inputfilegen.c
+  h_95716f3de0caf5 53,55,104-105,107,130-133,154,203-213,215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e5183f123690e4ae063e3ee3b5b0a1b6ced7205c",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
