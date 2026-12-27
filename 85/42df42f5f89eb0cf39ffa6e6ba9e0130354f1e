@@ -1,0 +1,16 @@
+tests/imfile-endregex-save-lf-persist.sh
+  h_95716f3de0caf5 4-12,18,21,31,39-49,51-53,55-60,62,64-65
+tests/imfile-endregex-save-lf.sh
+  h_95716f3de0caf5 4-10,16,27,35,37-41,43-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8542df42f5f89eb0cf39ffa6e6ba9e0130354f1e",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
