@@ -1,0 +1,22 @@
+tests/Makefile.am
+  h_95716f3de0caf5 18
+tests/lookup-reload-common.sh
+  h_95716f3de0caf5 1-67
+tests/lookup_table_rscript_reload.sh
+  h_95716f3de0caf5 3-6,9,13,15,20,23-24,26-27
+tests/lookup_table_rscript_reload_without_stub.sh
+  h_95716f3de0caf5 3-6,9,13,15,23-24,26-27
+tests/yaml-statements-reload-lookup.sh
+  h_95716f3de0caf5 14-16,18,22,24,35,55,57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cd8e7e24ae75e3a050fafe4066de2025199ffb69",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
