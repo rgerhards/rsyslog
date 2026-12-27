@@ -1,0 +1,30 @@
+tests/diag.sh
+  h_95716f3de0caf5 1820-1841
+tests/omfwd-subtree-tpl.sh
+  h_95716f3de0caf5 11,19,27
+tests/omfwd-tcp-user-timeout.sh
+  h_95716f3de0caf5 9,16,24
+tests/omfwd_impstats-tcp.sh
+  h_95716f3de0caf5 10,27,34-36,39,43
+tests/suspend-omfwd-via-file.sh
+  h_95716f3de0caf5 5-7,14,25,50,54-55
+tests/tcp_forwarding_dflt_tpl.sh
+  h_95716f3de0caf5 4-5,10,20,29
+tests/tcp_forwarding_ns_tpl.sh
+  h_95716f3de0caf5 13-14,29-35,40,48
+tests/tcp_forwarding_tpl.sh
+  h_95716f3de0caf5 4-5,10,17,26
+tests/yaml-omfwd-tcp-user-timeout.sh
+  h_95716f3de0caf5 9,29,34,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2869ecfcb46d45aeeef9045b9c34630b5fff4131",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
