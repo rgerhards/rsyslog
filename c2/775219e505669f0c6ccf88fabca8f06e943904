@@ -1,0 +1,22 @@
+tests/ratelimit_policy_watch.sh
+  h_95716f3de0caf5 9-12,14,16,27-34,36,51-52,59,61-64,66-67,74-78,80-81,85-87
+tests/ratelimit_policy_watch_debounce.sh
+  h_95716f3de0caf5 8-11,13,23-28,30-37,39-40,55-56,75-86,88-91,95-97
+tests/ratelimit_policy_watch_invalid.sh
+  h_95716f3de0caf5 8-11,13,25,40-41,46,48-49,53-55
+tests/ratelimit_policy_watch_multi.sh
+  h_95716f3de0caf5 8-11,14,16,37-44,46,50,52,70-73,86-94,96-98,105-108,110-114,119-123
+tests/yaml-ratelimit-policywatch.sh
+  h_95716f3de0caf5 8-11,13,24-31,33,66-67,74,76-79,84-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c2775219e505669f0c6ccf88fabca8f06e943904",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
