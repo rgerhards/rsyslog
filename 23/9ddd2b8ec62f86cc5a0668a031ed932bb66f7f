@@ -1,0 +1,18 @@
+devtools/release/apk-host-sign.py
+  h_95716f3de0caf5 148-152
+devtools/release/sister-lib-apk.sh
+  h_95716f3de0caf5 332-335
+tests/daily-stable-rpm-import-packages.sh
+  h_95716f3de0caf5 89,117-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "239ddd2b8ec62f86cc5a0668a031ed932bb66f7f",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
