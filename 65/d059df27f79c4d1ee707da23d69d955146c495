@@ -1,0 +1,22 @@
+tests/sndrcv_omsnmpv1_udp.sh
+  h_95716f3de0caf5 3-6
+tests/sndrcv_omsnmpv1_udp_dynsource.sh
+  h_95716f3de0caf5 3-6
+tests/sndrcv_omsnmpv1_udp_invalidoid.sh
+  h_95716f3de0caf5 3-6
+tests/snmptrapreceiver.py
+  h_95716f3de0caf5 110-111
+tests/snmptrapreceiverv2.py
+  h_95716f3de0caf5 93,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "65d059df27f79c4d1ee707da23d69d955146c495",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
