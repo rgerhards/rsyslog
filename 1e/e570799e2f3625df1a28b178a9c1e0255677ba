@@ -1,0 +1,14 @@
+runtime/nsd_ptcp.c
+  h_95716f3de0caf5 690-692,707,709,832,841-863,867,884-885,889-893,909-926,929-938
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ee570799e2f3625df1a28b178a9c1e0255677ba",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
