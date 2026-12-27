@@ -1,0 +1,22 @@
+contrib/AGENTS.md
+  h_95716f3de0caf5 58-59
+runtime/AGENTS.md
+  h_95716f3de0caf5 58-59
+tests/Makefile.am
+  h_95716f3de0caf5 1781
+tests/omhttp-retry-progress.sh
+  h_95716f3de0caf5 1-49
+tests/omhttp_server.py
+  h_95716f3de0caf5 144-151,189,217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b10990ed899755d066793085b09de3f964a5b4b6",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
