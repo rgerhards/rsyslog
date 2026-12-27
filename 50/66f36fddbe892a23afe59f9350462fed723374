@@ -1,0 +1,14 @@
+tests/libdbi-asyn.sh
+  h_95716f3de0caf5 4-7,10-24,30,46,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5066f36fddbe892a23afe59f9350462fed723374",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
