@@ -1,0 +1,16 @@
+tests/imklog-maxmessagesize-intmax.sh
+  h_95716f3de0caf5 18-19
+tests/yaml-imklog-maxmessagesize.sh
+  h_95716f3de0caf5 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6dfc793a7598b78e2cb9d74fd7c031e6fee59dda",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
