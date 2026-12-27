@@ -1,0 +1,36 @@
+runtime/AGENTS.md
+  h_95716f3de0caf5 161-165
+tests/Makefile.am
+  h_95716f3de0caf5 95-98,3856-3867
+tests/imtcp-listen-port-file-ready.sh
+  h_95716f3de0caf5 1-65
+tests/imtcp-tls-gtls-crl.sh
+  h_95716f3de0caf5 5,67-68,71,90,94-95,97,100,104
+tests/imtcp-tls-gtls-revocationcheck-error.sh
+  h_95716f3de0caf5 6,17,28,31
+tests/imtcp-tls-ossl-error-ca.sh
+  h_95716f3de0caf5 3-5,17,22,25
+tests/imtcp-tls-ossl-error-cert.sh
+  h_95716f3de0caf5 3-5,17,22,25
+tests/imtcp-tls-ossl-error-key.sh
+  h_95716f3de0caf5 3-5,17,22,25
+tests/imtcp-tls-ossl-error-key2.sh
+  h_95716f3de0caf5 3-5,17,22,25
+tests/override_listen.c
+  h_95716f3de0caf5 1-49
+tests/tls_error_file_not_found.sh
+  h_95716f3de0caf5 3-5,12-14,17,19,22,26-28
+tests/yaml-imtcp-listen-port-file-ready.sh
+  h_95716f3de0caf5 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "545fa7bbd3ba3639ce176e976f76f9cc4df35191",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
