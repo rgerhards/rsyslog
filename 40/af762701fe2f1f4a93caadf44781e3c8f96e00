@@ -1,0 +1,14 @@
+runtime/action.c
+  h_95716f3de0caf5 1948-1949,1954-1964,1967,1970-1972,1978,1983,1985,1995,1998,2046-2047,2099-2101,2124-2137,2153-2154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "40af762701fe2f1f4a93caadf44781e3c8f96e00",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
