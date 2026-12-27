@@ -1,0 +1,18 @@
+tests/sndrcv_udp_nonstdpt.sh
+  h_95716f3de0caf5 3,15,18-19,26-27
+tests/udp-msgreduc-orgmsg-vg.sh
+  h_95716f3de0caf5 3-4,24-25,29-30,33,36-37,44-45
+tests/udp-msgreduc-vg.sh
+  h_95716f3de0caf5 3-4,19,23-24,27-28,31,34-35,42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7a79527e82243736c617b7fc0fbdf563bec60328",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
