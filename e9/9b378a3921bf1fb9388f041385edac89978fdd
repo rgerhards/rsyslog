@@ -1,0 +1,56 @@
+tests/diag.sh
+  h_95716f3de0caf5 1572-1591,1598,1620,1643-1644
+tests/glbl-oversizeMsg-log-vg.sh
+  h_95716f3de0caf5 4,11,26-27
+tests/glbl-oversizeMsg-log.sh
+  h_95716f3de0caf5 4,11,26-27
+tests/glbl-oversizeMsg-split.sh
+  h_95716f3de0caf5 4,11,26-27
+tests/glbl-oversizeMsg-truncate.sh
+  h_95716f3de0caf5 4,11,25-26
+tests/imrelp-basic-hup.sh
+  h_95716f3de0caf5 4,7,17-18,20
+tests/imrelp-basic-oldstyle.sh
+  h_95716f3de0caf5 4,6,17-18
+tests/imrelp-bigmessage.sh
+  h_95716f3de0caf5 6,13,55-56
+tests/imrelp-invld-tlslib.sh
+  h_95716f3de0caf5 4,10,15,17
+tests/imrelp-long-msg.sh
+  h_95716f3de0caf5 4,6,17-18
+tests/imrelp-manyconn.sh
+  h_95716f3de0caf5 17,27-28
+tests/imrelp-maxDataSize-error.sh
+  h_95716f3de0caf5 4,14,19-20,23
+tests/imrelp-oversizeMode-accept.sh
+  h_95716f3de0caf5 4,11,21-22
+tests/imrelp-oversizeMode-truncate.sh
+  h_95716f3de0caf5 4,11,24-25
+tests/imrelp-persource-ratelimit-policy.sh
+  h_95716f3de0caf5 32,46,48
+tests/imrelp-sessionbreak-vg.sh
+  h_95716f3de0caf5 4-5,13,43,61
+tests/imrelp-tls-cfgcmd.sh
+  h_95716f3de0caf5 4,10,31,38
+tests/imrelp-tls-chainedcert.sh
+  h_95716f3de0caf5 21,44-45
+tests/imrelp-tls-mixed-chainedcert.sh
+  h_95716f3de0caf5 17,28,51-52
+tests/imrelp-tls-mixed-chainedcert2.sh
+  h_95716f3de0caf5 16,27,50-51
+tests/imrelp-tls.sh
+  h_95716f3de0caf5 12,27
+tests/imrelp_ratelimit_name.sh
+  h_95716f3de0caf5 11,23,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e99b378a3921bf1fb9388f041385edac89978fdd",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
