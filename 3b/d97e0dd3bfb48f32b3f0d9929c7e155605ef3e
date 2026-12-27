@@ -1,0 +1,38 @@
+tests/imtcp-bigmessage-octetcounting.sh
+  h_95716f3de0caf5 4-5,24-26,48-50
+tests/imtcp-bigmessage-octetstuffing.sh
+  h_95716f3de0caf5 27-29,52-54
+tests/mmsnareparse-enhanced-validation.sh
+  h_95716f3de0caf5 21-22,32-34
+tests/omudpspoof-fragment-send-failure.sh
+  h_95716f3de0caf5 26-27,42-44
+tests/omudpspoof-invalid-source.sh
+  h_95716f3de0caf5 25,36-37,51-53
+tests/omudpspoof-module-template-default.sh
+  h_95716f3de0caf5 56-57,60-62
+tests/sndrcv_omudpspoof-bigmsg.sh
+  h_95716f3de0caf5 60-61,77-79
+tests/sndrcv_omudpspoof.sh
+  h_95716f3de0caf5 45-46,50-51,64-66
+tests/sndrcv_omudpspoof_nonstdpt.sh
+  h_95716f3de0caf5 36-37,41-42,56-58
+tests/testsuites/yaml-omudpspoof-invalid-source.yaml
+  h_95716f3de0caf5 16-18
+tests/testsuites/yaml-omudpspoof-module-template-default.yaml
+  h_95716f3de0caf5 17-19
+tests/yaml-omudpspoof-invalid-source.sh
+  h_95716f3de0caf5 23,38,42-44
+tests/yaml-omudpspoof-module-template-default.sh
+  h_95716f3de0caf5 38,42-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3bd97e0dd3bfb48f32b3f0d9929c7e155605ef3e",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
