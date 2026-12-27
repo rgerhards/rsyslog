@@ -1,0 +1,20 @@
+tests/Makefile.am
+  h_95716f3de0caf5 192-194,3850-3856
+tests/internal-wakeup-preload.c
+  h_95716f3de0caf5 1-63
+tests/internal-wakeup.sh
+  h_95716f3de0caf5 1-37
+tools/AGENTS.md
+  h_95716f3de0caf5 39-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3c6a548ae3027bcd8f5be534fbba9fdfbee9fe56",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
