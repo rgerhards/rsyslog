@@ -1,0 +1,16 @@
+tests/imfile-endmsg.regex-vg.sh
+  h_95716f3de0caf5 4-6
+tests/imfile-endmsg.regex.sh
+  h_95716f3de0caf5 4-12,20,22,35,39-40,45-48,51-59,62-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1d21a2222333aabe5d633986a84f5819833d8705",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
