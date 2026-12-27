@@ -1,0 +1,18 @@
+plugins/imdtls/imdtls.c
+  h_95716f3de0caf5 68,265,274-277,280,284,289,395,1017,1305-1329,1356,1376
+runtime/wti.c
+  h_95716f3de0caf5 648-649,665-678
+runtime/wti.h
+  h_95716f3de0caf5 273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3da98d097da043cbffe042843144b4cfebd9e865",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
