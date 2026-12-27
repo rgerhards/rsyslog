@@ -1,0 +1,26 @@
+tests/diag.sh
+  h_95716f3de0caf5 3621-3628,3688-3689,3702-3703,5866-5867
+tests/externalstate-failed-rcvr.sh
+  h_95716f3de0caf5 3-5,8-10,19,24,34
+tests/failover-async.sh
+  h_95716f3de0caf5 9-10,22,27,35
+tests/failover-basic-vg.sh
+  h_95716f3de0caf5 9-10,22,25
+tests/failover-basic.sh
+  h_95716f3de0caf5 9-10,15,18,27
+tests/failover-rptd-vg.sh
+  h_95716f3de0caf5 9-10,22,27
+tests/omfwd-lb-susp.sh
+  h_95716f3de0caf5 13-17,29-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2d19d4a4747fcd8bf1370c8bbd52955d98686547",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
