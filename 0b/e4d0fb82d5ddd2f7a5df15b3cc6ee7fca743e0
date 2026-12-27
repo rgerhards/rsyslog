@@ -1,0 +1,16 @@
+benchmarks/queue-contention/latency-observer-selftest.py
+  h_95716f3de0caf5 30,32-42,90-93,99,112-119,126-135
+tests/queue-benchmark-latency-oracle.sh
+  h_95716f3de0caf5 4-6,28,37-77,81-84,87-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0be4d0fb82d5ddd2f7a5df15b3cc6ee7fca743e0",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
