@@ -1,0 +1,14 @@
+tests/pgsql-large-result.sh
+  h_95716f3de0caf5 62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4bd96fa40b6f94379521c9cd272fc53438a98a46",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
