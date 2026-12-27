@@ -1,0 +1,14 @@
+tests/omelasticsearch-maxbytes-boundary.sh
+  h_95716f3de0caf5 10-11,26,30,32,38,73-82,90,92,97,127,129,174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2c0e68ca1e098112a97674df2522ce7ecd133b9d",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
