@@ -1,0 +1,18 @@
+tests/Makefile.am
+  h_95716f3de0caf5 2900,3083-3084
+tests/imfile-queue-fulldelay.sh
+  h_95716f3de0caf5 1-57
+tests/yaml-imfile-queue-fulldelay.sh
+  h_95716f3de0caf5 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6c8d937c4ec0e34235411a3329802909f6e4c024",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
