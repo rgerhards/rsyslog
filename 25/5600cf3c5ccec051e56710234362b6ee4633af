@@ -1,0 +1,14 @@
+contrib/AGENTS.md
+  h_95716f3de0caf5 72-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "255600cf3c5ccec051e56710234362b6ee4633af",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
