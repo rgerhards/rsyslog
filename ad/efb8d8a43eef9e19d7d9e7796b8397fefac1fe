@@ -1,0 +1,24 @@
+tests/queue-sampling-isolation.sh
+  h_95716f3de0caf5 1-9,20-35,37-50
+  h_95716f3de0caf5 10-19,36
+tests/Makefile.am
+  h_95716f3de0caf5 256,258,260,4028
+  h_95716f3de0caf5 257,259,4029-4031
+runtime/AGENTS.md
+  h_95716f3de0caf5 45-46
+tests/testsuites/yaml-queue-sampling-isolation.yaml
+  h_95716f3de0caf5 1-40
+tests/yaml-queue-sampling-isolation.sh
+  h_95716f3de0caf5 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "adefb8d8a43eef9e19d7d9e7796b8397fefac1fe",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
