@@ -1,0 +1,98 @@
+tests/Makefile.am
+  h_95716f3de0caf5 2779-2783,5219-5224
+tests/diag.sh
+  h_95716f3de0caf5 1572-1625
+tests/glbl-oversizeMsg-log-vg.sh
+  h_95716f3de0caf5 4,12,19,27
+tests/glbl-oversizeMsg-log.sh
+  h_95716f3de0caf5 4,12,19,27
+tests/glbl-oversizeMsg-split.sh
+  h_95716f3de0caf5 4,12,19,27
+tests/glbl-oversizeMsg-truncate.sh
+  h_95716f3de0caf5 4,12,18,26
+tests/imrelp-basic-hup.sh
+  h_95716f3de0caf5 4,8,11,18
+tests/imrelp-basic.sh
+  h_95716f3de0caf5 7-8,12,15,22
+tests/imrelp-bigmessage.sh
+  h_95716f3de0caf5 3,14,24,56
+tests/imrelp-invld-tlslib.sh
+  h_95716f3de0caf5 4,8,11,16-17,19
+tests/imrelp-listen-port-file-errors.sh
+  h_95716f3de0caf5 1-51
+tests/imrelp-listen-port-file.sh
+  h_95716f3de0caf5 1-24
+tests/imrelp-long-msg.sh
+  h_95716f3de0caf5 4,7,11,18
+tests/imrelp-manyconn.sh
+  h_95716f3de0caf5 18,21,28
+tests/imrelp-maxDataSize-error.sh
+  h_95716f3de0caf5 4,7,15,20-22,25
+tests/imrelp-oversizeMode-accept.sh
+  h_95716f3de0caf5 4,12,15,22
+tests/imrelp-oversizeMode-truncate.sh
+  h_95716f3de0caf5 4,12,18,25
+tests/imrelp-persource-ratelimit-policy.sh
+  h_95716f3de0caf5 33,40,47
+tests/imrelp-sessionbreak-vg.sh
+  h_95716f3de0caf5 4-5,14,30,44
+tests/imrelp-tls-cfgcmd.sh
+  h_95716f3de0caf5 4-5,12,16,33
+tests/imrelp-tls-chainedcert.sh
+  h_95716f3de0caf5 22,31,45
+tests/imrelp-tls-mixed-chainedcert.sh
+  h_95716f3de0caf5 29,38,52
+tests/imrelp-tls-mixed-chainedcert2.sh
+  h_95716f3de0caf5 28,37,51
+tests/imrelp-tls-randconn-drop.sh
+  h_95716f3de0caf5 19,27,42
+tests/imrelp-tls.sh
+  h_95716f3de0caf5 13,16,28
+tests/imrelp_ratelimit_name.sh
+  h_95716f3de0caf5 12,17,24
+tests/omrelp-keepalive.sh
+  h_95716f3de0caf5 4,14,17,26,40-41
+tests/omrelp-small-stack.sh
+  h_95716f3de0caf5 22,25,31
+tests/omrelp-tls-ossl-authfail-no-cacert.sh
+  h_95716f3de0caf5 70,75,84,100
+tests/omrelp-tls-ossl-authfail-suspend.sh
+  h_95716f3de0caf5 4-5,17,22,31
+tests/sndrcv_relp-vg-rcvr.sh
+  h_95716f3de0caf5 6,27,30,36
+tests/sndrcv_relp-vg-sender.sh
+  h_95716f3de0caf5 6,27,30,36
+tests/sndrcv_relp.sh
+  h_95716f3de0caf5 6,14,17,23
+tests/sndrcv_relp_rebind.sh
+  h_95716f3de0caf5 7-8,16,20,26
+tests/sndrcv_relp_tls-cfgcmd.sh
+  h_95716f3de0caf5 18,23,35
+tests/sndrcv_relp_tls.sh
+  h_95716f3de0caf5 6,14,18,24
+tests/sndrcv_relp_tls_certvalid.sh
+  h_95716f3de0caf5 6-7,15,19,30
+tests/sndrcv_relp_tls_chainedcert.sh
+  h_95716f3de0caf5 6-7,20,26,38
+tests/sndrcv_relp_tls_prio.sh
+  h_95716f3de0caf5 6,47-50,54-55,68,76,83
+tests/solaris-subset.list
+  h_95716f3de0caf5 37-40
+tests/testsuites/sndrcv-relp-tls-prio-receiver.yaml
+  h_95716f3de0caf5 9
+tests/testsuites/yaml-imrelp-listen-port-file.yaml
+  h_95716f3de0caf5 1-20
+tests/yaml-imrelp-listen-port-file.sh
+  h_95716f3de0caf5 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5fc13709ccc3711362e543373f6de7c01fd9879d",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
