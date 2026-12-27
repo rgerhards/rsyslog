@@ -1,0 +1,14 @@
+tests/omfwd-lb-1target-retry-test_skeleton.sh
+  h_95716f3de0caf5 10-17,34,36-38,55,57-61,73-78,80-104,106-133,135-137,156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "28dfa0d334948f590db09438e3f8b8b72a138553",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
