@@ -1,0 +1,50 @@
+tests/parsertest-parse-3164-buggyday.sh
+  h_95716f3de0caf5 19-20,23,25
+tests/parsertest-parse-nodate.sh
+  h_95716f3de0caf5 19-20,23,25
+tests/parsertest-parse1.sh
+  h_95716f3de0caf5 19-20,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79
+tests/parsertest-parse3.sh
+  h_95716f3de0caf5 19-20,23,25
+tests/pmlastmsg.sh
+  h_95716f3de0caf5 19-20,23,25,27,29,31,33,35,37
+tests/pmrfc3164-AtSignsInHostname.sh
+  h_95716f3de0caf5 16-17,20,22,24,26
+tests/pmrfc3164-AtSignsInHostname_off.sh
+  h_95716f3de0caf5 12-13,16,19-21,24,26,28,30,33
+tests/pmrfc3164-defaultTag.sh
+  h_95716f3de0caf5 17-18,21,23,25,27
+tests/pmrfc3164-json.sh
+  h_95716f3de0caf5 15-16,19,21,23
+tests/pmrfc3164-msgFirstSpace.sh
+  h_95716f3de0caf5 16-17,20,22,24,26
+tests/pmrfc3164-tagEndingByColon.sh
+  h_95716f3de0caf5 12-13,16,19-21,24,26,28,30,32,35
+tests/pmsnare-ccbackslash.sh
+  h_95716f3de0caf5 26-27,30,32,34,36
+tests/pmsnare-cccstyle.sh
+  h_95716f3de0caf5 24-25,28,30,32,34,36,38,40
+tests/pmsnare-ccdefault.sh
+  h_95716f3de0caf5 21-22,25,27,29,31,33,35
+tests/pmsnare-ccoff.sh
+  h_95716f3de0caf5 21-22,25,27,29
+tests/pmsnare-default.sh
+  h_95716f3de0caf5 20-21,24,26,28,30,32,34,36,38
+tests/pmsnare-modoverride.sh
+  h_95716f3de0caf5 35-36,39,41,43,45
+tests/proprepltest-nolimittag.sh
+  h_95716f3de0caf5 17-18,21,23,25,27
+tests/proprepltest-rfctag.sh
+  h_95716f3de0caf5 17-18,21,23,25,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ef28e38d0fb1dce21759f7f3cb32f279ebee778",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
