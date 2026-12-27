@@ -1,0 +1,14 @@
+tests/omrelp-tls-ossl-authfail-suspend.sh
+  h_95716f3de0caf5 5-8,17,39,42,55-58,60-62,64-68,75-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "983d3e19f03cb29b7e4fa4db4c3ea22c7b2b2c7d",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
