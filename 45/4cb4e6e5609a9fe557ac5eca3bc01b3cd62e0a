@@ -1,0 +1,14 @@
+tests/imhiredis-queue-pop-error.sh
+  h_95716f3de0caf5 70-76,78,86-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "454cb4e6e5609a9fe557ac5eca3bc01b3cd62e0a",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
