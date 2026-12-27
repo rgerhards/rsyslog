@@ -1,0 +1,14 @@
+tests/imfile-ignore-old-file-5.sh
+  h_95716f3de0caf5 1,3-8,11,13-14,16,20-24,27-30,34-37,39-44,46-49,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d499591a0dc29d5c12ca397e7177d70904077189",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
