@@ -1,0 +1,14 @@
+tests/diag.sh
+  h_95716f3de0caf5 998-1001,1003-1009,1015-1019,1022-1027,1029,2304-2305,2307-2310,2677-2683
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6c78d5a1aa56c84baeed9ce1573677e0602b8f04",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
