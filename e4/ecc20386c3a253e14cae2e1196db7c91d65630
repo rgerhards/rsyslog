@@ -1,0 +1,20 @@
+doc/ai/module_map.yaml
+  h_95716f3de0caf5 180-184
+plugins/imtcp/imtcp.c
+  h_95716f3de0caf5 6-9,1430-1442,1458,1464-1482,1489-1493,1637
+runtime/tcpsrv.c
+  h_95716f3de0caf5 6-11,209-210,232-237,240,1963-1967,1969-2042,2067-2069,2071-2090,2092-2096,2098-2104,2127,2145,2147-2148,2168-2170,2257-2260,2807
+runtime/tcpsrv.h
+  h_95716f3de0caf5 371-375,377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e4ecc20386c3a253e14cae2e1196db7c91d65630",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
