@@ -1,0 +1,22 @@
+tests/mmdb-workers-tsan.sh
+  h_95716f3de0caf5 55-58
+tests/mmnormalize-turbo-hup-tsan.sh
+  h_95716f3de0caf5 67-70,96-100
+tests/mmnormalize-turbo-msgdup-concurrent-tsan.sh
+  h_95716f3de0caf5 79-82,85-87
+tests/mmnormalize-turbo-shared-getter-tsan.sh
+  h_95716f3de0caf5 82-85,88-90
+tests/mmnormalize-turbo-shared-set-tsan.sh
+  h_95716f3de0caf5 73-76,79-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ec998dc73dec37bc1684956a54417d6afe62100",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
