@@ -1,0 +1,26 @@
+tests/diag.sh
+  h_95716f3de0caf5 2828,3647,5389-5450,5454,5457-5463,5465,5467,5470-5472,5474-5479,5481-5482,5485-5516,5519-5526,5528-5533,5557-5564,5566-5601
+tests/imhiredis-queue.sh
+  h_95716f3de0caf5 4-5,11,37
+tests/imhiredis-redis-restart.sh
+  h_95716f3de0caf5 4-6,13,43,46,48
+tests/imhiredis-redis-start-after.sh
+  h_95716f3de0caf5 4-6,37,40,42
+tests/imhiredis-subscribe.sh
+  h_95716f3de0caf5 4-6,13-15,42-58
+tests/imhiredis-tls-use-cert.sh
+  h_95716f3de0caf5 4-5,12,42
+tests/omhiredis-publish.sh
+  h_95716f3de0caf5 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "94c23341686ec90efcf88c34ce3aefc8c124dd14",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
