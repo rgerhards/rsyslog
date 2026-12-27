@@ -1,0 +1,28 @@
+tests/diag.sh
+  h_95716f3de0caf5 938-943,948,1871-1889,1900,1906-1908,1924-1925,1932-1933,2329-2330,2633-2635,2637-2641,2643-2646,2656-2660,2662-2664,2669-2673
+  h_95716f3de0caf5 2647-2655,2665-2668,5970-5971
+tests/imhttp-getrequest-file.sh
+  h_95716f3de0caf5 21
+tests/Makefile.am
+  h_95716f3de0caf5 825
+tests/imhttp-post-payload-compress.sh
+  h_95716f3de0caf5 33
+tests/imhttp-post-payload-multi.sh
+  h_95716f3de0caf5 29
+tests/imhttp-post-payload-multi-lf.sh
+  h_95716f3de0caf5 31
+tests/diag-vg-child-status.sh
+  h_95716f3de0caf5 1-70,79-80,83-90,98-108,111-116
+  h_95716f3de0caf5 71-78,81-82,91-97,109-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "58a8e67a7f07900aced16f2a5f28509412546895",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
