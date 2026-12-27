@@ -1,0 +1,18 @@
+tests/Makefile.am
+  h_95716f3de0caf5 2813
+tests/imdtls-ephemeral-no-file.sh
+  h_95716f3de0caf5 1-31
+tests/imdtls-sessionbreak.sh
+  h_95716f3de0caf5 5-13,15,19,23-24,41-43,56-58,60-72,74-97,100-109,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "075c224b67aeed57439ba845216fb3ed0382423c",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
