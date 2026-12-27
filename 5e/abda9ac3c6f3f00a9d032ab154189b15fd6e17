@@ -1,0 +1,22 @@
+configure.ac
+  h_95716f3de0caf5 2154-2164,2180
+doc/Makefile.am
+  h_95716f3de0caf5 731
+doc/source/configuration/modules/imrelp.rst
+  h_95716f3de0caf5 3-4,9-21,104-107,282
+doc/source/reference/parameters/imrelp-listenportfilename.rst
+  h_95716f3de0caf5 1-96
+plugins/imrelp/imrelp.c
+  h_95716f3de0caf5 29,86-87,152,277-279,284-285,510-524,570-580,740-749,902-937,940-946,957,969-971
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5eabda9ac3c6f3f00a9d032ab154189b15fd6e17",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
