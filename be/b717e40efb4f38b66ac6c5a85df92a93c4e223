@@ -1,0 +1,16 @@
+doc/ai/module_map.yaml
+  h_95716f3de0caf5 120-122
+runtime/queue.c
+  h_95716f3de0caf5 5518-5521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "beb717e40efb4f38b66ac6c5a85df92a93c4e223",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
