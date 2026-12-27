@@ -1,0 +1,16 @@
+tests/omprog-restart-terminated-outfile.sh
+  h_95716f3de0caf5 5-8
+tests/omprog-restart-terminated.sh
+  h_95716f3de0caf5 12-18,21-26,45,48-50,55,58,71-127,131-134,136-140,147-148,155-157,165-166,172-179,203-209,212-213,217-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "becfb040d6ed23bbde38c9c555461ad6fd69c709",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
