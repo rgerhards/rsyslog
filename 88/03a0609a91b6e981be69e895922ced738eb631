@@ -1,0 +1,14 @@
+tests/imfile-logrotate-state-files.sh
+  h_95716f3de0caf5 3-7,107,118,122,126,134-149,162,174,181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8803a0609a91b6e981be69e895922ced738eb631",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
