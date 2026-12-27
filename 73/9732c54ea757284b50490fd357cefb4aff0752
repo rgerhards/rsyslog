@@ -1,0 +1,14 @@
+tools/rsyslogd.c
+  h_95716f3de0caf5 1171-1177,2057,2390-2391,2410,2515,2523-2525,2553-2556,2558-2564,2566-2567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "739732c54ea757284b50490fd357cefb4aff0752",
+  "prompts": {},
+  "humans": {
+    "h_95716f3de0caf5": {
+      "author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
